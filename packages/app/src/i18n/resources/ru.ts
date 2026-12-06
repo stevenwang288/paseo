@@ -3514,6 +3514,17 @@ export const ru: TranslationResources = {
       },
       workspaces: {
         unavailable: "Подключитесь к этому хосту, чтобы управлять рабочими пространствами",
+        autoArchiveTitle: "Архивировать рабочие пространства со слитыми PR",
+        autoArchiveHint:
+          "Автоматически архивировать чистые рабочие пространства Paseo после слияния их pull request",
+        autoArchiveUpdateFailed: "Не удалось обновить рабочие пространства",
+      },
+      terminalAgents: {
+        sectionTitle: "Терминальные агенты",
+        enableHooksTitle: "Включить хуки терминальных агентов",
+        enableHooksHint:
+          "Получайте уведомления и статус от терминальных агентов. Это устанавливает хуки в ваших файлах конфигурации агентов.",
+        enableHooksUpdateFailed: "Не удалось обновить хуки терминальных агентов",
       },
       terminalProfiles: {
         unavailable: "Подключитесь к этому хосту, чтобы управлять профилями терминала",

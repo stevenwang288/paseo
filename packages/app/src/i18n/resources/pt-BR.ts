@@ -3505,6 +3505,17 @@ export const ptBR: TranslationResources = {
       },
       workspaces: {
         unavailable: "Conecte-se a este host para gerenciar workspaces",
+        autoArchiveTitle: "Arquivar espaços de trabalho de PRs mesclados",
+        autoArchiveHint:
+          "Arquiva automaticamente os espaços de trabalho limpos do Paseo após o merge do pull request",
+        autoArchiveUpdateFailed: "Não foi possível atualizar os espaços de trabalho",
+      },
+      terminalAgents: {
+        sectionTitle: "Agentes de terminal",
+        enableHooksTitle: "Ativar hooks de agentes de terminal",
+        enableHooksHint:
+          "Receba notificações e status dos agentes de terminal. Isso instala hooks nos seus arquivos de configuração de agente.",
+        enableHooksUpdateFailed: "Não foi possível atualizar os hooks de agentes de terminal",
       },
       terminalProfiles: {
         unavailable: "Conecte-se a este host para gerenciar perfis de terminal",

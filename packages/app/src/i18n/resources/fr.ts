@@ -3528,6 +3528,17 @@ export const fr: TranslationResources = {
       },
       workspaces: {
         unavailable: "Connectez-vous à cet hôte pour gérer les espaces de travail",
+        autoArchiveTitle: "Archiver les espaces de travail des PR fusionnées",
+        autoArchiveHint:
+          "Archive automatiquement les espaces de travail Paseo propres après la fusion de leur pull request",
+        autoArchiveUpdateFailed: "Impossible de mettre à jour les espaces de travail",
+      },
+      terminalAgents: {
+        sectionTitle: "Agents de terminal",
+        enableHooksTitle: "Activer les hooks d'agents de terminal",
+        enableHooksHint:
+          "Recevez les notifications et l'état des agents de terminal. Cela installe des hooks dans vos fichiers de configuration d'agent.",
+        enableHooksUpdateFailed: "Impossible de mettre à jour les hooks d'agents de terminal",
       },
       terminalProfiles: {
         unavailable: "Connectez-vous à cet hôte pour gérer les profils de terminal",

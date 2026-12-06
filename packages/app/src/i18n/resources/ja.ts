@@ -3486,6 +3486,17 @@ export const ja: TranslationResources = {
       },
       workspaces: {
         unavailable: "ワークスペースを管理するにはこのホストに接続してください",
+        autoArchiveTitle: "マージ済み PR のワークスペースをアーカイブ",
+        autoArchiveHint:
+          "プルリクエストのマージ後にクリーンな Paseo ワークスペースを自動的にアーカイブします",
+        autoArchiveUpdateFailed: "ワークスペースを更新できません",
+      },
+      terminalAgents: {
+        sectionTitle: "ターミナルエージェント",
+        enableHooksTitle: "ターミナルエージェントのフックを有効にする",
+        enableHooksHint:
+          "ターミナルエージェントから通知とステータスを取得します。エージェントの設定ファイルにフックをインストールします。",
+        enableHooksUpdateFailed: "ターミナルエージェントのフックを更新できません",
       },
       terminalProfiles: {
         unavailable: "ターミナルプロファイルを管理するにはこのホストに接続してください",

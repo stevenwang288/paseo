@@ -3472,6 +3472,16 @@ export const ko: TranslationResources = {
       },
       workspaces: {
         unavailable: "워크스페이스를 관리하려면 이 호스트에 연결하세요",
+        autoArchiveTitle: "병합된 PR 워크스페이스 보관",
+        autoArchiveHint: "풀 리퀘스트가 병합되면 깨끗한 Paseo 워크스페이스를 자동으로 보관합니다",
+        autoArchiveUpdateFailed: "워크스페이스를 업데이트할 수 없습니다",
+      },
+      terminalAgents: {
+        sectionTitle: "터미널 에이전트",
+        enableHooksTitle: "터미널 에이전트 훅 활성화",
+        enableHooksHint:
+          "터미널 에이전트의 알림과 상태를 받습니다. 에이전트 설정 파일에 훅을 설치합니다.",
+        enableHooksUpdateFailed: "터미널 에이전트 훅을 업데이트할 수 없습니다",
       },
       terminalProfiles: {
         unavailable: "터미널 프로필을 관리하려면 이 호스트에 연결하세요",

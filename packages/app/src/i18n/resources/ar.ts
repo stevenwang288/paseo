@@ -3489,6 +3489,16 @@ export const ar: TranslationResources = {
       },
       workspaces: {
         unavailable: "Connect to this host to manage workspaces",
+        autoArchiveTitle: "أرشفة مساحات عمل طلبات الدمج المدمجة",
+        autoArchiveHint: "أرشفة مساحات عمل Paseo النظيفة تلقائيًا بعد دمج طلب الدمج الخاص بها",
+        autoArchiveUpdateFailed: "تعذر تحديث مساحات العمل",
+      },
+      terminalAgents: {
+        sectionTitle: "وكلاء الطرفية",
+        enableHooksTitle: "تمكين خطاطيف وكلاء الطرفية",
+        enableHooksHint:
+          "تلقَّ الإشعارات والحالة من وكلاء الطرفية. يثبّت هذا خطاطيف في ملفات إعدادات الوكيل لديك.",
+        enableHooksUpdateFailed: "تعذر تحديث خطاطيف وكلاء الطرفية",
       },
       terminalProfiles: {
         unavailable: "Connect to this host to manage terminal profiles",

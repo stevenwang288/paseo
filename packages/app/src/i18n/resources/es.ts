@@ -3524,6 +3524,17 @@ export const es: TranslationResources = {
       },
       workspaces: {
         unavailable: "Connect to this host to manage workspaces",
+        autoArchiveTitle: "Archivar espacios de trabajo de PR fusionados",
+        autoArchiveHint:
+          "Archiva automáticamente los espacios de trabajo limpios de Paseo después de fusionar su pull request",
+        autoArchiveUpdateFailed: "No se pudieron actualizar los espacios de trabajo",
+      },
+      terminalAgents: {
+        sectionTitle: "Agentes de terminal",
+        enableHooksTitle: "Habilitar hooks de agentes de terminal",
+        enableHooksHint:
+          "Recibe notificaciones y estado de los agentes de terminal. Esto instala hooks en tus archivos de configuración de agente.",
+        enableHooksUpdateFailed: "No se pudieron actualizar los hooks de agentes de terminal",
       },
       terminalProfiles: {
         unavailable: "Connect to this host to manage terminal profiles",

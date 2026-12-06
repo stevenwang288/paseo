@@ -3609,6 +3609,17 @@ export const en = {
       },
       workspaces: {
         unavailable: "Connect to this host to manage workspaces",
+        autoArchiveTitle: "Archive merged PR workspaces",
+        autoArchiveHint:
+          "Automatically archive clean Paseo workspaces after their pull request is merged",
+        autoArchiveUpdateFailed: "Unable to update workspaces",
+      },
+      terminalAgents: {
+        sectionTitle: "Terminal agents",
+        enableHooksTitle: "Enable terminal agent hooks",
+        enableHooksHint:
+          "Get notifications and status from terminal agents. This installs hooks in your agent config files.",
+        enableHooksUpdateFailed: "Unable to update terminal agent hooks",
       },
       terminalProfiles: {
         unavailable: "Connect to this host to manage terminal profiles",

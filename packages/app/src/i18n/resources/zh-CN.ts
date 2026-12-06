@@ -3472,6 +3472,15 @@ export const zhCN: TranslationResources = {
       },
       workspaces: {
         unavailable: "连接到这个 Host 以管理 Workspace",
+        autoArchiveTitle: "自动归档已合并 PR 的工作区",
+        autoArchiveHint: "PR 合并后自动归档干净的 Paseo 工作区",
+        autoArchiveUpdateFailed: "无法更新工作区",
+      },
+      terminalAgents: {
+        sectionTitle: "终端智能体",
+        enableHooksTitle: "启用终端智能体钩子",
+        enableHooksHint: "从终端智能体获取通知和状态。这会在你的 agent 配置文件中安装钩子。",
+        enableHooksUpdateFailed: "无法更新终端智能体钩子",
       },
       terminalProfiles: {
         unavailable: "连接到此主机以管理终端配置",
